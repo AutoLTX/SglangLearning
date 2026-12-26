@@ -1,0 +1,39 @@
+{
+  "id": "ef48d208c7ad4bac801ff5329b82f47e",
+  "object": "chat.completion",
+  "created": 1798293593,
+  "model": "Qwen/Qwen3-0.6B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "<think>...思考内容省略...</think>\n\n我是专注于人工智能与机器学习领域的技术专家，致力于用创新的方式解决复杂问题。",
+        "reasoning_content": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 151645
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 13,
+    "total_tokens": 214,
+    "completion_tokens": 201,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 201
+      }
+    ]
+  }
+}
